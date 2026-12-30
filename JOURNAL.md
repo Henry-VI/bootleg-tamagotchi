@@ -12,3 +12,6 @@
 - nothing works
 - pcb but everything is angry at me 
 - 16 errors, 29 warnings
+## 2026/12/30
+- it's done.
+- I hate hardware why is it so evil
